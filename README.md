@@ -1,9 +1,9 @@
 # Numerical observations on trace estimation for symmetric-plus-skew-symmetric matrices
 
-- **Author:** `[PSEUDONYM]`
+- **Author:** `Anonymous`
 - **Status:** Unrefereed technical note (Version 0.1, 2026-12-03) — **not externally peer-reviewed**
-- **Repository:** `[REPOSITORY-URL]`
-- **DOI:** `[DOI-NACH-VERGABE]`
+- **Repository:** ``
+- **DOI:** `https://github.com/Cumuloniklas/trace-estimation-skew-symmetric`
 
 ## Summary
 This repository contains numerical self-checks and an algebraic invariance note on stochastic trace estimation for non-symmetric matrices $A = S + \gamma K$ ($S = (A+A^T)/2$ PSD, $K = (A-A^T)/2$ skew-symmetric) at a fixed matvec budget $m=30$ ($n=200$, $300$ paired trials). No novelty claim is made, and the novelty status remains open.

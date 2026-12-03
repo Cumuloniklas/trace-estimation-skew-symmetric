@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or technical note, please cite it as below."
+title: "Numerical observations on trace estimation for symmetric-plus-skew-symmetric matrices – an unrefereed technical note"
+authors:
+  - name: "[PSEUDONYM]"
+version: "0.1"
+date-released: "2026-12-03"
+license: "MIT"
+url: "[REPOSITORY-URL]"
+doi: "[DOI-NACH-VERGABE]"

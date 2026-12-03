@@ -1,0 +1,35 @@
+=== 1. ROBUSTHEIT: SPEKTREN, DIMENSIONEN, BUDGETS ===
+
+Config: n=100, m=18, spectrum=exp
+ gamma |        Hutch MSE ± CI |      Hutch++ MSE ± CI | Ratio H++/H |      Sym-H++ MSE ± CI
+   0.0 | 1.040e-01 ± 1.80e-02 | 6.681e-02 ± 1.30e-02 |       0.643 | 1.281e-01 ± 2.39e-02
+  10.0 | 1.040e-01 ± 1.80e-02 | 3.335e-01 ± 8.11e-02 |       3.208 | 1.281e-01 ± 2.39e-02
+ 100.0 | 1.040e-01 ± 1.80e-02 | 3.367e-01 ± 7.59e-02 |       3.239 | 1.281e-01 ± 2.39e-02
+
+Config: n=300, m=30, spectrum=exp
+ gamma |        Hutch MSE ± CI |      Hutch++ MSE ± CI | Ratio H++/H |      Sym-H++ MSE ± CI
+   0.0 | 7.600e-02 ± 1.55e-02 | 1.168e-02 ± 2.75e-03 |       0.154 | 2.994e-02 ± 4.87e-03
+  10.0 | 7.600e-02 ± 1.55e-02 | 1.814e-01 ± 3.36e-02 |       2.387 | 2.994e-02 ± 4.87e-03
+ 100.0 | 7.600e-02 ± 1.55e-02 | 1.911e-01 ± 3.58e-02 |       2.515 | 2.994e-02 ± 4.87e-03
+
+Config: n=200, m=60, spectrum=exp
+ gamma |        Hutch MSE ± CI |      Hutch++ MSE ± CI | Ratio H++/H |      Sym-H++ MSE ± CI
+   0.0 | 3.556e-02 ± 6.48e-03 | 1.129e-04 ± 2.09e-05 |       0.003 | 1.192e-03 ± 2.45e-04
+  10.0 | 3.556e-02 ± 6.48e-03 | 6.937e-02 ± 1.21e-02 |       1.951 | 1.192e-03 ± 2.45e-04
+ 100.0 | 3.556e-02 ± 6.48e-03 | 7.423e-02 ± 1.28e-02 |       2.087 | 1.192e-03 ± 2.45e-04
+
+Config: n=200, m=30, spectrum=power
+ gamma |        Hutch MSE ± CI |      Hutch++ MSE ± CI | Ratio H++/H |      Sym-H++ MSE ± CI
+   0.0 | 7.218e-02 ± 1.35e-02 | 1.202e-04 ± 2.39e-05 |       0.002 | 4.315e-04 ± 8.29e-05
+  10.0 | 7.218e-02 ± 1.35e-02 | 1.293e-01 ± 2.45e-02 |       1.791 | 4.315e-04 ± 8.29e-05
+ 100.0 | 7.218e-02 ± 1.35e-02 | 1.754e-01 ± 3.99e-02 |       2.430 | 4.315e-04 ± 8.29e-05
+
+Config: n=200, m=30, spectrum=flat
+ gamma |        Hutch MSE ± CI |      Hutch++ MSE ± CI | Ratio H++/H |      Sym-H++ MSE ± CI
+   0.0 | 7.112e-02 ± 1.16e-02 | 2.145e-01 ± 3.54e-02 |       3.017 | 2.129e-01 ± 3.84e-02
+  10.0 | 7.112e-02 ± 1.16e-02 | 2.197e-01 ± 3.62e-02 |       3.089 | 2.129e-01 ± 3.84e-02
+ 100.0 | 7.112e-02 ± 1.16e-02 | 2.192e-01 ± 3.62e-02 |       3.083 | 2.129e-01 ± 3.84e-02
+
+=== 2. AKTIVER WIDERLEGUNGSVERSUCH: GEMEINSAMER UNTERRAUM (R1) ===
+R1 gamma=  0.0 | Hutch=6.525e-02 | Hutch++=8.539e-32 (Ratio=1.309e-30) | Sym-H++=8.712e-32
+R1 gamma=100.0 | Hutch=6.525e-02 | Hutch++=6.026e-29 (Ratio=9.235e-28) | Sym-H++=1.519e-28

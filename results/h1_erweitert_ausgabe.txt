@@ -1,0 +1,13 @@
+=== 1. FAIR XTRACE & SKETCH-VERTEILUNG (GAUSSIAN vs RADEMACHER) ===
+
+--- Dense S, Gaussian (n=200, m=30) ---
+gamma=  0.0 | Hutch=6.641e-02 | Hutch++=1.123e-02 (Ratio 0.169 [0.12, 0.24]) | Sym-H++=3.682e-02 | XTrace(fair)=2.713e-03
+gamma=100.0 | Hutch=6.641e-02 | Hutch++=1.815e-01 (Ratio 2.733 [2.05, 3.75]) | Sym-H++=3.682e-02 | XTrace(fair)=8.588e-02
+
+--- Dense S, Rademacher (n=200, m=30) ---
+gamma=  0.0 | Hutch=6.280e-02 | Hutch++=1.037e-02 (Ratio 0.165 [0.12, 0.22]) | Sym-H++=3.213e-02 | XTrace(fair)=N/A
+gamma=100.0 | Hutch=6.280e-02 | Hutch++=1.414e-01 (Ratio 2.252 [1.66, 2.96]) | Sym-H++=3.213e-02 | XTrace(fair)=N/A
+
+--- Diag S, Rademacher (n=200, m=30) ---
+gamma=  0.0 | Hutch=0.000e+00 | Hutch++=6.303e-03 (Ratio inf (Hutch=0)) | Sym-H++=1.645e-02 | XTrace(fair)=N/A
+gamma=100.0 | Hutch=7.903e-29 | Hutch++=2.001e-02 (Ratio inf (Hutch=0)) | Sym-H++=1.645e-02 | XTrace(fair)=N/A

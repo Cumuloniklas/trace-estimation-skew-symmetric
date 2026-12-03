@@ -1,0 +1,18 @@
+
+=== Paired Stats: n=200, m=30, gamma=0.0 (n_trials=300) ===
+Hutch    | Bias^2=1.938e-07 | Var=6.924e-02 | MSE=6.901e-02
+Hutch++  | Bias^2=3.628e-06 | Var=1.047e-02 | MSE=1.044e-02
+Sym-H++  | Bias^2=3.019e-05 | Var=3.445e-02 | MSE=3.437e-02
+XTrace   | Bias^2=1.596e-05 | Var=2.850e-03 | MSE=2.857e-03
+Paired Ratio Hutch++/Hutch: 0.151 (95% CI [0.120, 0.190])
+Paired Ratio XTrace/Hutch: 0.041 (95% CI [0.032, 0.053])
+Paired Ratio Sym-H++/Hutch++: 3.291 (95% CI [2.660, 4.136])
+
+=== Paired Stats: n=200, m=30, gamma=100.0 (n_trials=300) ===
+Hutch    | Bias^2=1.938e-07 | Var=6.924e-02 | MSE=6.901e-02
+Hutch++  | Bias^2=2.812e-05 | Var=1.632e-01 | MSE=1.627e-01
+Sym-H++  | Bias^2=3.019e-05 | Var=3.445e-02 | MSE=3.437e-02
+XTrace   | Bias^2=2.653e-05 | Var=1.039e-01 | MSE=1.036e-01
+Paired Ratio Hutch++/Hutch: 2.358 (95% CI [1.871, 3.047])
+Paired Ratio XTrace/Hutch: 1.501 (95% CI [1.203, 1.868])
+Paired Ratio Sym-H++/Hutch++: 0.211 (95% CI [0.166, 0.260])

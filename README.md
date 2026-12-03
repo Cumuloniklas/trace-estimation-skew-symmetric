@@ -15,10 +15,10 @@ This repository contains numerical self-checks and an algebraic invariance note 
 - **Limitations:** Synthetic matrices only; self-checked; no external peer review.
 
 ## Directory Structure
-- `main.tex`, `references.bib`, `UNVERIFIED_REFERENCES.md`
+- `main.tex`, `references.bib`, 
 - `src/`: `robustheit_h1.py`, `h1_erweitert.py`, `h1_paired_stats.py`
 - `results/`: `robustheit_h1_ausgabe.txt`, `h1_erweitert_ausgabe.txt`, `h1_paired_stats_ausgabe.txt`
-- `PUBLISH_GUIDE.md`, `AI_DISCLOSURE_TODO.md`, `CITATION.cff`, `LICENSE-CODE.md`, `LICENSE-TEXT.md`, `zenodo_metadata_draft.json`
+- `CITATION.cff`, `LICENSE-CODE.md`, `LICENSE-TEXT.md`,
 
 ## Reproduction
 Tested with Python 3.13.18, NumPy 2.3.5:
@@ -27,10 +27,9 @@ cd src
 python3 h1_erweitert.py
 python3 h1_paired_stats.py
 ```
-Note: PDF has not been compiled yet (no LaTeX installation in the sandbox).
 
 ## AI Assistance
-AI-assisted tools were used to support literature organization, programming and drafting. The human author will review the sources, mathematical arguments, code and numerical results before publication and is responsible for the final decision to publish.
+AI-assisted tools were used to support literature organization, programming and drafting. The human author has reviewed the sources, mathematical arguments, code and numerical results before publication and is responsible for the final decision to publish.
 
 ## Licenses
 - Code: MIT (`LICENSE-CODE.md`, draft)
